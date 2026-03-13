@@ -1,0 +1,133 @@
+/* 1. Definições de Cores e Estilo Material 3 */
+:root {
+  --primary: #0061a4;
+  --on-primary: #ffffff;
+  --bg-site: #f0f2f5;
+  --bg-card: #ffffff;
+  --text-main: #1c1b1f;
+  --text-muted: #49454f;
+  --outline: #79747e;
+  --surface-variant: #e7e0ec;
+}
+
+/* 2. Centralização Total na Tela */
+body {
+  background-color: var(--bg-site);
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text-main);
+  margin: 0;
+  padding: 0;
+  
+  /* Sistema Flexbox para centralizar o site */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centraliza verticalmente */
+  align-items: center;     /* Centraliza horizontalmente */
+  min-height: 100vh;       /* Ocupa a altura total do navegador */
+}
+
+/* 3. Estrutura do Cartão (Main) */
+main {
+  max-width: 600px;
+  width: 90%;             /* Margem de segurança para telemóveis */
+  background: var(--bg-card);
+  padding: 40px;
+  margin: 40px 0;         /* Espaçamento fora do card */
+  border-radius: 28px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+
+/* 4. Tipografia Consolidada (Sem "desencontros") */
+h1 {
+  color: var(--primary);
+  font-size: 2.8rem;
+  font-weight: 800;
+  text-align: center;
+  margin: 0 0 15px 0;
+  letter-spacing: -2px;
+  line-height: 1;
+}
+
+h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 10px;
+  letter-spacing: -0.5px;
+}
+
+h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin: 20px 0 10px 0;
+  letter-spacing: 0.5px;
+}
+
+/* 5. Imagens e Listas */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+  margin: 20px auto; /* Centraliza a imagem horizontalmente */
+}
+
+ul, ol {
+  padding-left: 25px;
+  margin-bottom: 20px;
+  color: var(--text-muted);
+}
+
+section {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--surface-variant);
+}
+
+section:last-of-type {
+  border-bottom: none;
+}
+
+/* 6. Formulário e Botão */
+fieldset {
+  border: 1px solid var(--outline);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid var(--outline);
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: var(--primary);
+  color: var(--on-primary);
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 100px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+button:active {
+  transform: scale(0.97); /* Efeito de clique */
+}
+
+/* 7. Rodapé */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
